@@ -1,0 +1,330 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    box-sizing: border-box;
+}
+
+
+div {
+    display: block;
+}
+
+.sky {
+    width: 100vw;
+    height: 45vh; 
+    position: absolute;
+}
+
+.house {
+    position: absolute;
+    width: 100vw;
+    top: 30px;
+}
+
+.green-grass {
+    width: 100vw;
+    height: 3vh;
+    background-color: green;
+    position: absolute;
+    top: 43vh;
+    left: 0;
+    }
+
+.green-grass2 {
+        width: 100vw;
+    height: 4vh;
+    background-color: green;
+    position: absolute;
+    top: 96vh;
+    left: 0;
+}
+
+.road {
+    width: 100%;
+    height: 150px;
+    background: url('./imgi_5_road.jfif') repeat-x;
+    background-size: contain;
+    position: absolute;
+    left: 0;
+}
+
+.road1 {
+    top: 340px; 
+}
+
+.road2 {
+    top: 563px; 
+}
+
+.middle-road {
+        background-color: #313030;
+    width: 100%;
+    height: 90px;
+    position: absolute;
+    top: 65vh;
+    left: 0;
+    z-index: 5;
+}
+
+
+.plane {
+    position: absolute;
+    left: 100%;
+    top: 2vh;
+    width: 300px;
+    animation: plane 3.5s linear infinite;
+}
+
+.sportcar {
+    position: absolute;
+    width: 120px;
+    top: 48vh;
+    animation: sportcar 3.5s linear infinite;
+    z-index: 10;
+}
+
+.ped1 {
+    position: absolute;
+    width: 120px;
+    top: 30vh;
+    animation: ped1 8.5s linear infinite;
+    z-index: 10;
+}
+
+.ped2 {
+    position: absolute;
+    width: 120px;
+    top: 30vh;
+    animation: ped2 8.5s linear infinite;
+    z-index: 10;
+}
+
+.rider {
+    position: absolute;
+    width: 100px;
+    top: 74vh;
+    animation: rider 4.5s linear infinite;
+    z-index: 10;
+}
+
+.taxi {
+    
+    
+    position: absolute;
+    width: 130px;
+    top: 74vh;
+    animation: taxi 5.5s linear infinite;
+    z-index: 10;
+}
+
+.taxi2 {
+    position: absolute;
+    width: 130px;
+    top: 55vh;
+    animation: taxi2 5.5s linear infinite;
+    z-index: 10;
+}
+
+.helicopter {
+    position: absolute;
+    left: 100%;
+    top: 2vh;
+    width: 250px;
+    animation: helicopter 4.5s linear infinite;
+    }
+.cyclist {
+        position: absolute;
+    width: 100px;
+    top: 87vh;
+    animation: cyclist 7.5s linear infinite;
+    z-index: 10;
+
+}
+.bird {
+    position: absolute;
+    width: 150px;
+    left: 500px;
+    top: 5vh;
+}
+
+.bird2 {
+    position: absolute;
+    width: 180px;
+    left: 800px;
+    top: 2vh;
+}
+
+.sign-post,
+.sign-post2,
+.solar-lamp,
+.solar-lamp2,
+.solar-lamp3,
+.solar-lamp4 {
+    position: absolute;
+    z-index: 10;
+}
+.sign-post {
+    width: 200px;
+    top: 51vh;
+    left: 300px;
+    }
+
+.sign-post2 {
+    width: 200px;
+    top: 51vh;
+    left: 54%;
+}
+
+.solar-lamp {
+        width: 100px;
+    height: 150px;
+    top: 53vh;
+    left: 50px;
+}
+
+.solar-lamp2 {
+    width: 100px;
+    height: 150px;
+    top: 53vh;
+    left: 45%;
+}
+
+.solar-lamp3 {
+        width: 100px;
+    height: 150px;
+    top: 53vh;
+    left: 70%;
+    }
+
+.solar-lamp4 {
+        width: 100px;
+    height: 150px;
+    top: 53vh;
+    left: 90%;
+}
+
+.truck {
+        position: absolute;
+    width: 150px;
+    top: 79vh;
+    animation: truck 6.5s linear infinite;
+    z-index: 10;
+}
+
+.truck2 {
+    position: absolute;
+    width: 150px;
+    top: 40vh;
+    animation: truck2 7.5s linear infinite;
+    z-index: 10;
+}
+
+
+
+@keyframes plane {
+    0% {
+        transform: translate(1500px, 0px);
+    }
+
+    100% {
+        transform: translate(-2000px, 0px);
+    }
+}
+
+
+@keyframes cyclist {
+    0% {
+        transform: translate(-1200px, 0px);
+    }
+
+    100% {
+        transform: translate(2000px, 0px);
+    }
+}
+
+@keyframes helicopter {
+    0% {
+        transform: translate(1000px, 0px);
+    }
+    
+    100% {
+        transform: translate(-2000px, 0px);
+    }
+}
+
+@keyframes sportcar {
+    0% {
+        transform: translate(-1500px);
+    }
+
+    100% {
+        transform: translate(2000px);
+    }
+}
+
+@keyframes taxi {
+    0% {
+        transform: translate(1500px);
+    }
+    100% {
+        transform: translate(-2000px);
+    }
+}
+
+@keyframes ped1 {
+    0% {
+        transform: translate(-1500px);
+    }
+    100% {
+        transform: translate(2000px);
+    }
+}
+
+@keyframes ped2 {
+    0% {
+        transform: translate(2000px);
+    }
+    100% {
+        transform: translate(-1500px);
+    }
+}
+
+
+@keyframes rider {
+    0% {
+        transform: translate(2000px);
+    }
+    100% {
+        transform: translate(-1500px);
+    }
+    
+}
+
+@keyframes truck {
+    0% {
+        transform: translate(1500px);
+    }
+    100% {
+        transform: translate(-1000px);
+    }
+}
+
+@keyframes truck2 {
+    0% {
+        transform: translate(-1000px);
+    }
+    100% {
+        transform: translate(1500px);    
+    }
+}
+
+@keyframes taxi2 {
+    0% {
+        transform: translate(-1500px);
+    }
+    100% {
+        transform: translate(2000px);
+    }
+}
